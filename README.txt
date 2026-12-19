@@ -1,4 +1,4 @@
-360-FAAR README v0.7.0 - Firewall Analysis Audit and Repair
+360-FAAR README - Firewall Analysis Audit and Repair
 
    ________   _______________           ________________      _____ __________ 
    \_____  \ /  _____/\   _  \          \_   _____/  _  \    /  _  \\______   \
@@ -71,13 +71,15 @@ Features
     * CONFIG TYPES: - cisco soon!
     * od = logexported logs, object dumper format config, fwdoc format nat rules csv
     * ns = syslog format logs, screenos6 format config, nats are included in policy but not processed fuly yet, fwdoc format nats can be used though
-    * cs = cisco asa syslog file, cisco ASA format config, - not ready yet
+    * cs = cisco asa syslog file, cisco ASA format config,
+    * pa = Palo Alto NGFW Terraform module objects, groups, interfaces, zones and policy.
     * 
     * OUTPUT TYPES:
     * od = Output an odumper/ofiller format config to file, and print the dbedit for the rulebase creation to screen
     * ns = Outputs netscreen screenos6 objects and policies (requires a netscreen config or zone info)
     * cs = Cisco asa format config, objects and policies.
     * pa = Palo Alto NGFW Terraform module objects, groups, interfaces, zones and policy.
+
     * 
     * JSON OPTIONS:
     * in  = read <cionfig>.logjson.txt for each config.
